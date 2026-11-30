@@ -2,33 +2,44 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Bonus Codes: Promo Code AVEE | AVEE WINS</title>
-  <meta name="description" content="Bookmaker bonus codes with terms, minimum deposit, wagering and expiry. Use promo code AVEE. 18+.">
-  <link rel="canonical" href="https://aveewins.com/bonus-codes">
-  <meta property="og:title" content="Bonus Codes: Promo Code AVEE | AVEE WINS">
-  <meta property="og:description" content="Bookmaker bonus codes with terms, minimum deposit, wagering and expiry. Use promo code AVEE. 18+.">
-  <link rel="stylesheet" href="style.css">
+  <title>Bonus Codes | AVEE WINS</title>
   <style>
+    body {
+      font-family: sans-serif;
+      background-color: #0b192c;
+      color: #ffffff;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #00d4ff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
     .card {
+      background: #1e3e62;
+      border-radius: 10px;
+      padding: 20px;
       position: relative;
       overflow: hidden;
-      z-index: 1;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
     }
-    .card-bg-logo {
+    .card::before {
+      content: "";
       position: absolute;
-      inset: 0;
-      background-size: 130px auto;
+      top: 10px;
+      right: 10px;
+      width: 80px;
+      height: 80px;
+      background-size: contain;
       background-repeat: no-repeat;
-      background-position: right 14px bottom 14px;
-      opacity: 0.14;
-      pointer-events: none;
-      z-index: -1;
+      background-position: center;
+      opacity: 0.2;
     }
-    .logo-1xbet { background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/1xBet_logo.svg/320px-1xBet_logo.svg.png'); }
-    .logo-megapari { background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Megapari_logo.png/320px-Megapari_logo.png'); }
-    .logo-melbet { background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Melbet_logo.svg/320px-Melbet_logo.svg.png'); }
-    .logo-paripulse { background-image: url('https://paripulse.com/favicon.ico'); }
-    .logo-linebet { background-image: url('https://linebet.com/favicon.ico'); }
-    
-
+    .logo-1xbet::before
