@@ -1,698 +1,814 @@
 ```html
-<!doctype html>
-<html lang="en" class="scroll-smooth">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AVEE WINS | Verified Betting Bonus Codes &amp; Guides 2026</title>
-  <!-- Load Tailwind CSS for responsive dark-themed UI -->
+  <!-- Viewport settings for responsive layout across mobile, tablet, and desktop -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <title>AVEE WINS — Casino Theme Bonus Directory &amp; Promo Code AVEE</title>
+
+  <!-- Load Inter font and Tailwind CSS via CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Load Google Font: Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
   <script>
-    // Configure custom theme colors and Inter typography
+    // Configure Tailwind theme tokens and casino accent palette
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
           },
           colors: {
-            navy: {
-              950: '#07101d',
-              900: '#0b192c',
-              800: '#102136',
-              700: '#16325b',
-              600: '#1e3e62',
-              500: '#2b4c7e',
-            }
-          }
-        }
-      }
+            casino: {
+              bg: '#060c1a',
+              surface: '#0c162d',
+              card: '#101e3c',
+              border: '#1e3563',
+              gold: '#fbbf24',
+              goldBright: '#fde047',
+              emerald: '#10b981',
+              royal: '#2563eb',
+            },
+          },
+        },
+      },
     };
   </script>
-</head>
-<body class="bg-[#0b192c] text-white font-sans antialiased selection:bg-[#00d4ff] selection:text-[#0b192c] overflow-x-hidden">
 
-  <!-- Sticky Top Header -->
-  <nav class="sticky top-0 z-40 bg-[#0b192c]/95 backdrop-blur-md border-b border-[#1e3e62]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-      <a href="#" class="flex items-center gap-2.5 group shrink-0">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#00d4ff] to-[#0077ff] flex items-center justify-center font-black text-[#0b192c] text-lg shadow-lg shadow-[#00d4ff]/20 group-hover:scale-105 transition-transform">
-          A
+  <style>
+    /* Base styling and subtle casino felt/glow atmosphere */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #060c1a;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    /* Subtle casino radial glow background */
+    .casino-hero-bg {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(251, 191, 36, 0.14), transparent 42%),
+        radial-gradient(circle at 85% 25%, rgba(37, 99, 235, 0.22), transparent 48%),
+        radial-gradient(circle at 50% 85%, rgba(16, 185, 129, 0.12), transparent 45%),
+        linear-gradient(180deg, #091328 0%, #060c1a 100%);
+    }
+
+    /* Gentle floating motion for decorative casino icons */
+    @keyframes floatCasino {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-5px);
+      }
+    }
+
+    .casino-float {
+      animation: floatCasino 3.6s ease-in-out infinite;
+    }
+
+    /* Prevent long words or codes from breaking layout boundaries */
+    .safe-text {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-casino-bg text-slate-100 antialiased">
+
+  <!-- Toast notification banner (replaces alert/confirm) -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-xl border border-amber-400/50 bg-slate-900/95 px-4 py-3 text-sm font-semibold text-amber-300 shadow-2xl backdrop-blur"
+  >
+    <span id="toastMessage">Promo code copied!</span>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-40 border-b border-blue-900/60 bg-slate-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+
+      <!-- Brand Identity with Slot Machine & Dice Casino Vibe -->
+      <a href="#top" class="flex items-center gap-3 rounded-xl py-1 pr-2 transition hover:opacity-95 focus:outline-none focus:ring-2 focus:ring-amber-400">
+        <!-- Custom inline SVG emblem combining a casino badge, slot reel accent, and dice -->
+        <div class="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-amber-400/60 bg-gradient-to-br from-amber-400 via-yellow-500 to-amber-600 text-slate-950 shadow-lg shadow-amber-500/20">
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="14" rx="3" />
+            <path d="M8 8v6M12 8v6M16 8v6" />
+            <path d="M7 21h10" />
+          </svg>
+          <!-- Mini dice pip badge -->
+          <span class="absolute -bottom-1.5 -right-1.5 flex h-5 w-5 items-center justify-center rounded-md border border-slate-900 bg-emerald-400 text-[10px] font-black text-slate-950 shadow" title="Casino Dice">
+            &#9861;
+          </span>
         </div>
-        <span class="font-extrabold text-lg sm:text-xl tracking-wider text-white">AVEE <span class="text-[#00d4ff]">WINS</span></span>
+
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="text-lg font-black tracking-tight text-white sm:text-xl">AVEE</span>
+            <span class="rounded-md bg-amber-400/20 px-1.5 py-0.5 text-xs font-extrabold uppercase tracking-wider text-amber-300 border border-amber-400/40">
+              WINS
+            </span>
+          </div>
+          <p class="flex items-center gap-1.5 text-[11px] font-medium text-amber-200/80">
+            <span>&#127922;</span>
+            <span>&#127920;</span>
+            <span class="truncate">Casino &amp; Bookmaker Bonus Hub</span>
+          </p>
+        </div>
       </a>
 
-      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-300">
-        <a href="#bookmakers" class="hover:text-[#00d4ff] transition-colors">Bonus Codes</a>
-        <a href="#features" class="hover:text-[#00d4ff] transition-colors">Why Us</a>
-        <button type="button" onclick="openCalculatorModal()" class="hover:text-[#00d4ff] transition-colors cursor-pointer">Bet Calculator</button>
-        <a href="#guide" class="hover:text-[#00d4ff] transition-colors">2026 Guide</a>
-      </div>
+      <!-- Center Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-5 text-sm font-semibold text-slate-300 lg:flex">
+        <a href="#quick-jump" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blue-950/70 hover:text-amber-300">Quick Jump</a>
+        <a href="#bonus-offers" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blue-950/70 hover:text-amber-300">Bonus Codes</a>
+        <a href="#bet-calculator" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blue-950/70 hover:text-amber-300">Bet Calculator</a>
+        <a href="#guide-2026" class="rounded-lg px-2.5 py-1.5 transition hover:bg-blue-950/70 hover:text-amber-300">2026 Guide</a>
+      </nav>
 
-      <button type="button" onclick="copyGlobalPromo(this)" class="bg-[#102136] hover:bg-[#1e3e62] border border-dashed border-[#00d4ff] px-3 py-1.5 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-2 transition-all cursor-pointer shrink-0">
-        <span class="text-gray-400 hidden sm:inline">Code:</span>
-        <span class="text-[#00d4ff] tracking-widest">AVEE</span>
-        <span class="bg-[#ffaa00] text-black px-2 py-0.5 rounded text-xs font-extrabold">Copy</span>
-      </button>
-    </div>
-  </nav>
+      <!-- Header Enlarged PROMO CODE: AVEE Highlight & Copy Action -->
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+        <div class="flex items-center gap-2 rounded-xl border-2 border-amber-400 bg-amber-400/15 px-3 py-1.5 shadow-md shadow-amber-500/10">
+          <span class="text-xs font-bold uppercase tracking-wide text-amber-200 sm:text-sm">PROMO CODE:</span>
+          <span class="text-base font-black tracking-wider text-amber-300 sm:text-xl">AVEE</span>
+        </div>
 
-  <!-- Hero Section -->
-  <header class="relative overflow-hidden bg-gradient-to-b from-[#1e3e62]/75 via-[#102136] to-[#0b192c] border-b-2 border-[#00d4ff] py-14 sm:py-20 px-4">
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-64 bg-[#00d4ff]/10 blur-3xl rounded-full pointer-events-none"></div>
-
-    <div class="relative max-w-4xl mx-auto text-center">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0b192c]/80 border border-[#00d4ff]/40 text-xs sm:text-sm font-semibold text-[#00d4ff] mb-6">
-        <span class="w-2 h-2 rounded-full bg-[#00ff66] animate-pulse"></span>
-        <span>Verified Bonus Directory • 2026</span>
-      </div>
-
-      <h1 class="text-4xl sm:text-5xl md:text-6xl font-black uppercase tracking-tight text-white mb-5 drop-shadow-lg leading-tight">
-        BET SMARTER, <span class="text-[#00ff66]">WIN BIGGER</span>
-      </h1>
-
-      <p class="text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-normal leading-relaxed mb-8">
-        Verified betting bonus codes, expert bookmaker reviews, and essential iGaming tools. No noise, no fake hype.
-      </p>
-
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#bookmakers" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#00d4ff] to-[#0077ff] text-white font-bold text-base shadow-lg shadow-[#00d4ff]/25 hover:brightness-110 transition-all">
-          Browse Bonus Codes
-        </a>
-        <button type="button" onclick="openCalculatorModal()" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-[#102136] hover:bg-[#1e3e62] border border-[#2b4c7e] text-white font-bold text-base transition-all flex items-center justify-center gap-2 cursor-pointer">
-          <svg class="w-5 h-5 text-[#ffaa00]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
-          </svg>
-          <span>Open Bet Calculator</span>
+        <button
+          type="button"
+          onclick="copyPromoCode('AVEE')"
+          class="rounded-xl border border-amber-300/60 bg-gradient-to-r from-amber-400 to-yellow-500 px-3.5 py-2 text-xs font-extrabold uppercase tracking-wide text-slate-950 shadow-lg shadow-amber-500/20 transition hover:brightness-105 active:scale-95 sm:text-sm"
+        >
+          Copy Promo Code
         </button>
       </div>
+
     </div>
   </header>
 
-  <!-- Stats Banner -->
-  <section class="max-w-5xl mx-auto px-4 -mt-8 relative z-10">
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-[#16325b] border border-[#2b4c7e] rounded-2xl p-5 sm:p-6 shadow-2xl">
-      <div class="text-center p-2 sm:border-r border-[#2b4c7e]">
-        <div class="text-3xl sm:text-4xl font-black text-[#00d4ff] mb-1">10+</div>
-        <div class="text-sm font-medium text-gray-300">Bookmakers Reviewed</div>
-      </div>
-      <div class="text-center p-2 sm:border-r border-[#2b4c7e]">
-        <div class="text-3xl sm:text-4xl font-black text-[#00ff66] mb-1">500%</div>
-        <div class="text-sm font-medium text-gray-300">Highest Bonus (1Win)</div>
-      </div>
-      <div class="text-center p-2">
-        <div class="text-3xl sm:text-4xl font-black text-[#ffaa00] mb-1">100%</div>
-        <div class="text-sm font-medium text-gray-300">Independent Reviews</div>
-      </div>
-    </div>
-  </section>
+  <!-- Main Content -->
+  <main id="top" class="flex-1">
 
-  <!-- Promo Highlight Banner -->
-  <section class="max-w-4xl mx-auto px-4 mt-8">
-    <div class="bg-[#00d4ff] text-[#0b192c] rounded-xl p-4 sm:px-6 sm:py-4 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-lg shadow-[#00d4ff]/20">
-      <div class="font-extrabold text-base sm:text-lg text-center sm:text-left">
-        10+ Verified Betting Bonus Codes, One Promo: <span class="underline decoration-2 underline-offset-4 tracking-wider">AVEE</span>
+    <!-- Hero Section with Casino Theme, Slot/Dice Icons, and Enlarged Promo Code Banner -->
+    <section class="casino-hero-bg relative overflow-hidden border-b border-blue-900/50 py-10 sm:py-14">
+      <!-- Decorative Casino SVG & Dice Accents -->
+      <div class="pointer-events-none absolute right-6 top-6 hidden opacity-20 md:block casino-float" aria-hidden="true">
+        <svg class="h-24 w-24 text-amber-400" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="8" y="10" width="48" height="36" rx="6" />
+          <rect x="14" y="16" width="10" height="24" rx="2" />
+          <rect x="27" y="16" width="10" height="24" rx="2" />
+          <rect x="40" y="16" width="10" height="24" rx="2" />
+          <path d="M18 52h28" stroke-width="3" stroke-linecap="round" />
+        </svg>
       </div>
-      <button type="button" onclick="copyGlobalPromo(this)" class="bg-[#0b192c] text-[#00ff66] hover:bg-[#102136] px-5 py-2 rounded-lg font-bold text-sm tracking-wide transition-colors cursor-pointer shrink-0">
-        Copy Code AVEE
-      </button>
-    </div>
-  </section>
 
-  <!-- Circular Navigation Bar with White Logo Badges -->
-  <section aria-label="Bookmaker Quick Navigation" class="mt-8 bg-[#102136] border-y border-[#1e3e62] py-6 px-4">
-    <div class="max-w-7xl mx-auto">
-      <p class="text-center text-xs uppercase tracking-widest text-gray-400 font-semibold mb-4">Quick Jump to Bookmakers</p>
-      <div id="circular-nav" class="flex items-center justify-start md:justify-center overflow-x-auto md:flex-wrap gap-4 sm:gap-5 pb-2 md:pb-0">
-        <!-- Populated dynamically via JS -->
-      </div>
-    </div>
-  </section>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
 
-  <!-- Main Content Container -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <!-- Left Hero Copy -->
+          <div class="space-y-5 lg:col-span-7">
+            <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-amber-300">
+              <span>&#127920;</span>
+              <span>&#9861;</span>
+              <span>Casino &amp; Sports Bonus Directory &bull; 2026</span>
+            </div>
 
-    <!-- Bookmaker Cards Grid -->
-    <section id="bookmakers" class="scroll-mt-24">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
-        <div>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Verified Bonus Code Offers</h2>
-          <p class="text-gray-400 text-sm sm:text-base mt-1">Use promo code <span class="text-[#00d4ff] font-bold">AVEE</span> during registration to unlock your welcome bonus.</p>
+            <h1 class="safe-text text-3xl font-black tracking-tight text-white sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]">
+              SPIN, ROLL &amp; WIN BIGGER WITH
+              <span class="bg-gradient-to-r from-amber-300 via-yellow-400 to-emerald-400 bg-clip-text text-transparent">
+                VERIFIED CASINO CODES
+              </span>
+            </h1>
+
+            <p class="max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+              Explore top bookmakers and casino welcome offers with slot reels, dice energy, and transparent bonus terms. Unlock rewards using our signature code across supported platforms.
+            </p>
+
+            <!-- Hero Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#bonus-offers"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-blue-600/25 transition hover:from-blue-500 hover:to-indigo-500"
+              >
+                <span>&#127920;</span>
+                <span>Browse Bonus Codes</span>
+              </a>
+
+              <a
+                href="#bet-calculator"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-900/90 px-5 py-3 text-sm font-bold text-slate-100 transition hover:border-amber-400/60 hover:text-amber-300"
+              >
+                <span>&#9861;</span>
+                <span>Open Bet Calculator</span>
+              </a>
+            </div>
+
+            <!-- Hero Stats Row -->
+            <div class="grid grid-cols-1 gap-3 pt-2 sm:grid-cols-3">
+              <div class="rounded-2xl border border-blue-900/70 bg-slate-900/75 p-4">
+                <div class="text-2xl font-black text-amber-300">10+</div>
+                <div class="mt-0.5 text-xs font-medium text-slate-400">Bookmakers &amp; Casinos</div>
+              </div>
+              <div class="rounded-2xl border border-blue-900/70 bg-slate-900/75 p-4">
+                <div class="text-2xl font-black text-emerald-400">500%</div>
+                <div class="mt-0.5 text-xs font-medium text-slate-400">Up To Welcome Boosts</div>
+              </div>
+              <div class="rounded-2xl border border-blue-900/70 bg-slate-900/75 p-4">
+                <div class="text-2xl font-black text-sky-400">100%</div>
+                <div class="mt-0.5 text-xs font-medium text-slate-400">Clear Promo Terms</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Highlight Card: Enlarged PROMO CODE: AVEE & Casino Showcase -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl border-2 border-amber-400/70 bg-gradient-to-b from-slate-900 via-blue-950/70 to-slate-950 p-6 shadow-2xl shadow-amber-500/10 sm:p-7">
+              <div class="flex items-center justify-between gap-2 border-b border-slate-800 pb-4">
+                <div class="flex items-center gap-2.5">
+                  <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-400/15 text-xl">&#127920;</span>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-amber-300">VIP Casino &amp; Sports Key</p>
+                    <p class="text-xs text-slate-400">Use at registration where eligible</p>
+                  </div>
+                </div>
+                <span class="text-2xl" aria-hidden="true">&#127922;</span>
+              </div>
+
+              <!-- Enlarged Promo Code Display -->
+              <div class="my-6 rounded-2xl border-2 border-dashed border-amber-400 bg-slate-950/90 p-5 text-center">
+                <div class="text-xs font-extrabold uppercase tracking-[0.2em] text-amber-200/90 sm:text-sm">
+                  PROMO CODE:
+                </div>
+                <div class="mt-1 text-4xl font-black tracking-[0.14em] text-amber-300 sm:text-5xl">
+                  AVEE
+                </div>
+                <p class="mt-2 text-xs text-slate-400">
+                  Enlarged &amp; highlighted for quick entry on bonus forms
+                </p>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyPromoCode('AVEE')"
+                class="w-full rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 px-5 py-3.5 text-sm font-black uppercase tracking-wider text-slate-950 shadow-lg shadow-amber-500/25 transition hover:brightness-105 active:scale-[0.99] sm:text-base"
+              >
+                Copy Promo Code
+              </button>
+
+              <!-- Casino Reel Strip -->
+              <div class="mt-5 grid grid-cols-3 gap-2 text-center text-[11px] font-semibold text-slate-300">
+                <div class="rounded-xl border border-slate-800 bg-slate-900/80 px-2 py-2">
+                  <span class="block text-base">&#127920;</span>
+                  <span>Slot Reels</span>
+                </div>
+                <div class="rounded-xl border border-slate-800 bg-slate-900/80 px-2 py-2">
+                  <span class="block text-base">&#9861;</span>
+                  <span>Lucky Dice</span>
+                </div>
+                <div class="rounded-xl border border-slate-800 bg-slate-900/80 px-2 py-2">
+                  <span class="block text-base">&#127183;</span>
+                  <span>Table Action</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <div class="text-xs text-gray-400 bg-[#102136] px-3 py-2 rounded-lg border border-[#1e3e62] self-start sm:self-auto">
-          18+ | New Players Only | T&amp;Cs Apply
-        </div>
-      </div>
-
-      <div id="cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Bookmaker Cards populated dynamically via JS -->
       </div>
     </section>
 
-    <!-- Feature Cards Grid -->
-    <section id="features" class="mt-16 scroll-mt-24">
-      <div class="text-center mb-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#00d4ff]">Why Bettors Trust Us</span>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Smart iGaming Starts Here</h2>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="bg-[#102136] border border-[#1e3e62] hover:border-[#00d4ff]/50 rounded-2xl p-6 text-center transition-all">
-          <div class="w-12 h-12 rounded-xl bg-[#16325b] text-[#00ff66] flex items-center justify-center mx-auto mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-            </svg>
+    <!-- Quick Jump to Bookmakers Section (Circular Logos) -->
+    <section id="quick-jump" class="border-b border-blue-900/50 bg-slate-950/60 py-10 sm:py-12">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="mb-6 flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-amber-400">Quick Jump Navigation</p>
+            <h2 class="mt-1 text-xl font-black text-white sm:text-2xl">Jump Directly to Bookmaker Logos</h2>
           </div>
-          <h3 class="font-bold text-lg text-white mb-2">Verified Codes</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Every bonus code is tested before it's listed — no expired or fake offers.</p>
+          <p class="text-xs text-slate-400 sm:text-sm">Tap any circular brand logo to scroll to its bonus card</p>
         </div>
 
-        <div class="bg-[#102136] border border-[#1e3e62] hover:border-[#00d4ff]/50 rounded-2xl p-6 text-center transition-all">
-          <div class="w-12 h-12 rounded-xl bg-[#16325b] text-[#00d4ff] flex items-center justify-center mx-auto mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"></path>
-            </svg>
-          </div>
-          <h3 class="font-bold text-lg text-white mb-2">Fully Independent</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">We don't take affiliate payments to rank a bookmaker higher than it deserves.</p>
-        </div>
-
-        <div class="bg-[#102136] border border-[#1e3e62] hover:border-[#00d4ff]/50 rounded-2xl p-6 text-center transition-all">
-          <div class="w-12 h-12 rounded-xl bg-[#16325b] text-[#ffaa00] flex items-center justify-center mx-auto mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
-            </svg>
-          </div>
-          <h3 class="font-bold text-lg text-white mb-2">Free Tools</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Bet calculator and odds guides included, no signup required.</p>
-        </div>
-
-        <div class="bg-[#102136] border border-[#1e3e62] hover:border-[#00d4ff]/50 rounded-2xl p-6 text-center transition-all">
-          <div class="w-12 h-12 rounded-xl bg-[#16325b] text-rose-400 flex items-center justify-center mx-auto mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
-            </svg>
-          </div>
-          <h3 class="font-bold text-lg text-white mb-2">Responsible First</h3>
-          <p class="text-gray-400 text-sm leading-relaxed">Clear 18+ and responsible gambling notices on every page.</p>
-        </div>
+        <!-- Container populated dynamically by JavaScript so circles and cards stay 100% synced -->
+        <div id="quickJumpContainer" class="grid grid-cols-3 gap-4 sm:grid-cols-5 md:grid-cols-9"></div>
       </div>
     </section>
 
-    <!-- Interactive Bet Calculator Section -->
-    <section id="calculator-section" class="mt-16 bg-gradient-to-br from-[#16325b] to-[#102136] border border-[#00d4ff] rounded-2xl p-6 sm:p-10 shadow-2xl">
-      <div class="max-w-3xl mx-auto text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0b192c] text-[#00d4ff] text-xs font-bold uppercase tracking-wider mb-3">
-          Interactive Betting Tool
-        </div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-3">Bet Calculator &amp; Bonus Boost</h2>
-        <p class="text-gray-300 text-sm sm:text-base mb-6">
-          Calculate your potential returns before placing any bet. Use code <span class="text-[#00ff66] font-bold">AVEE</span> for extra welcome bonus value.
-        </p>
-
-        <div class="bg-[#0b192c] border border-[#2b4c7e] rounded-xl p-5 sm:p-6 text-left">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
-            <div>
-              <label for="inline-stake" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Bet Stake ($)</label>
-              <input type="number" id="inline-stake" value="50" min="1" step="any" oninput="calculateInlineBet()" class="w-full bg-[#102136] border border-[#2b4c7e] focus:border-[#00d4ff] focus:outline-none rounded-lg px-4 py-3 text-white font-bold text-lg">
+    <!-- Verified Bonus Code Offers Section -->
+    <section id="bonus-offers" class="py-12 sm:py-14">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <div class="inline-flex items-center gap-2 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-emerald-300">
+              <span>&#127922;</span>
+              <span>Active Directory</span>
             </div>
-            <div>
-              <label for="inline-odds" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Decimal Odds</label>
-              <input type="number" id="inline-odds" value="2.50" min="1.01" step="0.01" oninput="calculateInlineBet()" class="w-full bg-[#102136] border border-[#2b4c7e] focus:border-[#00d4ff] focus:outline-none rounded-lg px-4 py-3 text-white font-bold text-lg">
-            </div>
+            <h2 class="mt-2 text-2xl font-black tracking-tight text-white sm:text-3xl">
+              Verified Bonus Code Offers
+            </h2>
+            <p class="mt-1 text-sm text-slate-400">
+              Use <span class="font-extrabold text-amber-300">PROMO CODE: AVEE</span> when signing up where supported.
+            </p>
           </div>
 
-          <div class="grid grid-cols-2 gap-4 bg-[#102136] rounded-xl p-4 border border-[#1e3e62]">
-            <div>
-              <span class="block text-xs text-gray-400">Potential Profit</span>
-              <span id="inline-profit" class="text-xl sm:text-2xl font-black text-[#00ff66]">$75.00</span>
-            </div>
-            <div>
-              <span class="block text-xs text-gray-400">Total Return</span>
-              <span id="inline-return" class="text-xl sm:text-2xl font-black text-[#00d4ff]">$125.00</span>
-            </div>
-          </div>
-
-          <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-3 pt-4 border-t border-[#1e3e62]">
-            <span class="text-xs text-gray-400">Apply code <strong class="text-[#00d4ff]">AVEE</strong> to unlock welcome bonus boosts</span>
-            <button type="button" onclick="openCalculatorModal()" class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-[#ffaa00] hover:bg-amber-400 text-black font-bold text-sm transition-colors cursor-pointer">
-              Open Full Calculator Modal
+          <!-- Global Promo Code Pill -->
+          <div class="flex flex-wrap items-center gap-3 rounded-2xl border border-amber-400/50 bg-slate-900/90 px-4 py-2.5">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-300">PROMO CODE:</span>
+            <span class="text-lg font-black tracking-wider text-amber-300 sm:text-xl">AVEE</span>
+            <button
+              type="button"
+              onclick="copyPromoCode('AVEE')"
+              class="rounded-lg bg-amber-400 px-3 py-1.5 text-xs font-extrabold uppercase text-slate-950 transition hover:bg-amber-300"
+            >
+              Copy Promo Code
             </button>
           </div>
         </div>
+
+        <!-- Bookmaker Offer Cards Grid -->
+        <div id="offersGrid" class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3"></div>
       </div>
     </section>
 
-    <!-- Educational SEO Guide Section -->
-    <article id="guide" class="mt-16 bg-[#102136]/60 border border-[#1e3e62] rounded-2xl p-6 sm:p-10 text-gray-300 leading-relaxed scroll-mt-24">
-      <h2 class="text-2xl sm:text-3xl font-extrabold text-white border-b-2 border-[#1e3e62] pb-4 mb-6">
-        Betting Bonus Codes 2026: The Complete Guide to Online Betting Promos
-      </h2>
-      <p class="mb-6">
-        Finding a reliable betting bonus code in 2026 can feel overwhelming. With dozens of online bookmakers and casino platforms competing for new players, every site claims to have the "best welcome bonus." At <strong class="text-white">AVEE WINS</strong>, we cut through the noise and verify every online betting promo code before it's listed — so you can claim real value, not fake hype.
-      </p>
+    <!-- Bet Calculator & Bonus Boost Section -->
+    <section id="bet-calculator" class="border-t border-blue-900/50 bg-slate-950/65 py-12 sm:py-14">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="rounded-3xl border border-blue-900/80 bg-slate-900/85 p-6 shadow-xl sm:p-8">
+          <div class="mb-6 flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Interactive Tool</span>
+              <h2 class="mt-1 text-2xl font-black text-white">Bet Calculator &amp; Odds Estimator</h2>
+            </div>
+            <span class="rounded-xl border border-amber-400/40 bg-amber-400/10 px-3 py-1.5 text-xs font-bold text-amber-300 sm:text-sm">
+              PROMO CODE: <strong class="text-base font-black">AVEE</strong>
+            </span>
+          </div>
 
-      <h3 class="text-xl font-bold text-[#00d4ff] mt-8 mb-3">What is a Betting Bonus Code?</h3>
-      <p class="mb-6">
-        A bonus code, sometimes called a promo code or referral code, is a short string of characters — like code <strong class="text-[#00ff66]">AVEE</strong> — that unlocks an extra welcome offer when you register with a bookmaker or online casino. Depending on the platform, this could mean a deposit match bonus, free bets, free spins, or a no-deposit bonus.
-      </p>
+          <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <div class="space-y-4 lg:col-span-2">
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="stakeInput" class="block text-xs font-bold uppercase tracking-wider text-slate-300">
+                    Bet Stake ($)
+                  </label>
+                  <input
+                    id="stakeInput"
+                    type="number"
+                    min="1"
+                    step="any"
+                    value="50"
+                    oninput="calculateReturn()"
+                    class="mt-2 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-base font-bold text-white focus:border-amber-400 focus:outline-none"
+                  />
+                </div>
 
-      <h3 class="text-xl font-bold text-[#00d4ff] mt-8 mb-3">Types of Betting and iGaming Bonuses</h3>
-      <ul class="space-y-3 mb-6 list-disc pl-5">
-        <li>
-          <strong class="text-white">Welcome bonus:</strong> A one-time deposit match offered to new players, often ranging from 100% to 500% depending on the bookmaker.
-        </li>
-        <li>
-          <strong class="text-white">Free bets:</strong> Site credit you can use on sports betting markets without risking your own money.
-        </li>
-        <li>
-          <strong class="text-white">Free spins:</strong> Bonus rounds on slot games, common with online casino welcome packages.
-        </li>
-        <li>
-          <strong class="text-white">Cashback bonus:</strong> A partial refund on losses over a set period, popular with regular bettors.
-        </li>
-      </ul>
+                <div>
+                  <label for="oddsInput" class="block text-xs font-bold uppercase tracking-wider text-slate-300">
+                    Decimal Odds
+                  </label>
+                  <input
+                    id="oddsInput"
+                    type="number"
+                    min="1.01"
+                    step="0.05"
+                    value="2.50"
+                    oninput="calculateReturn()"
+                    class="mt-2 w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-3 text-base font-bold text-white focus:border-amber-400 focus:outline-none"
+                  />
+                </div>
+              </div>
 
-      <h3 class="text-xl font-bold text-[#00d4ff] mt-8 mb-3">How to Use a Bonus Code the Right Way</h3>
-      <p>
-        Enter your promo code <strong class="text-[#00d4ff]">AVEE</strong> at signup, complete the required minimum deposit, and the bonus is usually credited automatically. Before you claim any offer, always check the wagering requirements, minimum deposit limits, and bonus expiry dates.
-      </p>
-    </article>
+              <p class="text-xs text-slate-400">
+                Estimates potential payout and profit based on stake and decimal odds. Always review official bookmaker terms and local regulations.
+              </p>
+            </div>
 
-    <!-- Tag Cloud -->
-    <section aria-label="Related Topics and Tags" class="mt-12 pt-8 border-t border-[#1e3e62]">
-      <h4 class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4">Related Tags &amp; Topics</h4>
-      <div class="flex flex-wrap gap-2.5">
-        <a href="#1xbet" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">1XBET bonus code</a>
-        <a href="#guide" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">betting bonus codes 2026</a>
-        <a href="#bookmakers" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">online betting promo</a>
-        <a href="#megapari" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">megapari bonus</a>
-        <a href="#melbet" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">melbet bonus code</a>
-        <a href="#paripulse" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">paripulse bonus code</a>
-        <a href="#linebet" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">linebet promo</a>
-        <button type="button" onclick="openCalculatorModal()" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors cursor-pointer">free bet calculator</button>
-        <a href="#1xbet" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">sports betting bonuses</a>
-        <a href="#megapari" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">online casino welcome bonus</a>
-        <a href="#melbet" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">free spins bonus</a>
-        <a href="#bookmakers" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">no deposit bonus</a>
-        <a href="#linebet" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">cashback betting bonus</a>
-        <a href="#betongame" class="bg-[#16325b] hover:bg-[#1e3e62] text-gray-300 hover:text-[#00d4ff] px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors">VIP betting rewards</a>
+            <div class="flex flex-col justify-between rounded-2xl border border-amber-400/40 bg-slate-950 p-5">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between text-sm">
+                  <span class="text-slate-400">Estimated Profit:</span>
+                  <span id="profitOutput" class="text-lg font-extrabold text-emerald-400">$75.00</span>
+                </div>
+                <div class="flex items-center justify-between border-t border-slate-800 pt-3 text-sm">
+                  <span class="text-slate-400">Total Return:</span>
+                  <span id="returnOutput" class="text-2xl font-black text-amber-300">$125.00</span>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                onclick="copyPromoCode('AVEE')"
+                class="mt-5 w-full rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-black uppercase tracking-wider text-slate-950 transition hover:bg-amber-300"
+              >
+                Copy Promo Code
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2026 Guide Section -->
+    <section id="guide-2026" class="py-12 sm:py-14">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6">
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-blue-900/70 bg-slate-900/75 p-6">
+            <div class="text-2xl">&#127920;</div>
+            <h3 class="mt-3 text-lg font-bold text-white">1. Pick a Platform</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Use the quick-jump logo circles or browse the offer cards to compare minimum deposits, bonus types, and validity periods.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-blue-900/70 bg-slate-900/75 p-6">
+            <div class="text-2xl">&#9861;</div>
+            <h3 class="mt-3 text-lg font-bold text-white">2. Apply PROMO CODE: AVEE</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Click <strong class="text-amber-300">Copy Promo Code</strong> and enter <strong class="text-amber-300">AVEE</strong> during registration in the promo code field where available.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-blue-900/70 bg-slate-900/75 p-6">
+            <div class="text-2xl">&#127183;</div>
+            <h3 class="mt-3 text-lg font-bold text-white">3. Play Responsibly</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-400">
+              Check wagering requirements, eligible games or markets, and age restrictions before participating.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Responsible Gambling Footer -->
-  <footer class="bg-[#07101d] border-t border-[#1e3e62] py-10 px-4 text-center">
-    <div class="max-w-4xl mx-auto">
-      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-rose-500/10 border border-rose-500/30 text-rose-400 text-xs font-bold mb-4">
-        <span>18+ ONLY</span>
-        <span>•</span>
-        <span>RESPONSIBLE GAMBLING</span>
+  <!-- Footer -->
+  <footer class="border-t border-blue-900/60 bg-slate-950 py-8 text-xs text-slate-400">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:px-6 sm:text-left">
+      <div>
+        <p class="font-bold text-slate-200">AVEE WINS &bull; Casino &amp; Bookmaker Bonus Directory</p>
+        <p class="mt-1">18+ Only. Gambling involves financial risk. Please play responsibly.</p>
       </div>
-      <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-4">
-        Gambling involves financial risk. Please bet responsibly and only wager what you can afford to lose. Promo code <strong class="text-white">AVEE</strong> is subject to individual bookmaker terms and conditions.
-      </p>
-      <p class="text-xs text-gray-500">
-        &copy; 2026 AVEE WINS. All Rights Reserved.
-      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <span class="rounded-lg border border-amber-400/40 bg-amber-400/10 px-3 py-1.5 font-extrabold text-amber-300">
+          PROMO CODE: AVEE
+        </span>
+        <button
+          type="button"
+          onclick="copyPromoCode('AVEE')"
+          class="rounded-lg bg-slate-800 px-3 py-1.5 font-bold text-white transition hover:bg-slate-700"
+        >
+          Copy Promo Code
+        </button>
+      </div>
     </div>
   </footer>
 
-  <!-- Full Bet Calculator Modal -->
-  <div id="calculator-modal" role="dialog" aria-modal="true" aria-labelledby="modal-calc-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-    <div class="bg-[#102136] border-2 border-[#00d4ff] rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
-      <div class="flex items-center justify-between border-b border-[#1e3e62] pb-4 mb-5">
-        <div class="flex items-center gap-2">
-          <span class="w-3 h-3 rounded-full bg-[#00ff66]"></span>
-          <h3 id="modal-calc-title" class="text-xl font-extrabold text-white">Bet Calculator &amp; Bonus Boost</h3>
-        </div>
-        <button type="button" onclick="closeCalculatorModal()" aria-label="Close modal" class="text-gray-400 hover:text-white p-1.5 rounded-lg bg-[#1e3e62]/50 cursor-pointer">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-          </svg>
-        </button>
-      </div>
-
-      <div class="space-y-4">
-        <div>
-          <label for="modal-stake" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1.5">Stake Amount ($)</label>
-          <input type="number" id="modal-stake" value="100" min="1" step="any" oninput="calculateModalBet()" class="w-full bg-[#0b192c] border border-[#2b4c7e] focus:border-[#00d4ff] focus:outline-none rounded-xl px-4 py-3 text-white font-bold text-lg">
-        </div>
-
-        <div>
-          <label for="modal-odds" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-1.5">Decimal Odds</label>
-          <input type="number" id="modal-odds" value="3.20" min="1.01" step="0.01" oninput="calculateModalBet()" class="w-full bg-[#0b192c] border border-[#2b4c7e] focus:border-[#00d4ff] focus:outline-none rounded-xl px-4 py-3 text-white font-bold text-lg">
-        </div>
-
-        <div class="flex items-center justify-between bg-[#0b192c] p-3.5 rounded-xl border border-[#1e3e62]">
-          <div>
-            <span class="text-sm font-semibold text-white block">Apply 200% Bonus Boost</span>
-            <span class="text-xs text-gray-400">Simulates extra bonus with code AVEE</span>
-          </div>
-          <input type="checkbox" id="modal-boost" onchange="calculateModalBet()" class="w-5 h-5 accent-[#00ff66] rounded cursor-pointer">
-        </div>
-
-        <div class="bg-[#0b192c] border border-[#00d4ff]/40 rounded-xl p-4 grid grid-cols-2 gap-4">
-          <div>
-            <span class="text-xs text-gray-400 block">Potential Profit</span>
-            <span id="modal-profit" class="text-2xl font-black text-[#00ff66]">$220.00</span>
-          </div>
-          <div>
-            <span class="text-xs text-gray-400 block">Total Return</span>
-            <span id="modal-return" class="text-2xl font-black text-[#00d4ff]">$320.00</span>
-          </div>
-        </div>
-
-        <div class="bg-[#16325b] rounded-xl p-3 text-center">
-          <p class="text-xs text-gray-300 mb-2">Use promo code <strong class="text-[#00ff66]">AVEE</strong> during signup.</p>
-          <button type="button" onclick="copyGlobalPromo(this)" class="w-full py-2.5 rounded-lg bg-[#ffaa00] hover:bg-amber-400 text-black font-extrabold text-sm transition-colors cursor-pointer">
-            Copy Code AVEE
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Notification Box (Replaces alert()) -->
-  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-[#00ff66] text-[#0b192c] font-extrabold px-5 py-3 rounded-xl shadow-2xl flex items-center gap-2.5">
-    <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path>
-    </svg>
-    <span id="toast-message">Promo code AVEE copied!</span>
-  </div>
-
+  <!-- Application Data & Interactive Logic -->
   <script>
-    // Verified bookmaker configurations using local assets/<FILENAME> paths
-    const bookmakers = [
+    /**
+     * Bookmaker directory data using root-level image filenames matching the GitHub repo.
+     * Each entry includes a short fallback badge in case an image file fails to load.
+     */
+    const BOOKMAKERS = [
       {
         id: '1xbet',
         name: '1XBET',
-        logo: 'assets/1XBET.jpeg',
-        fallbackBg: '#0056b3',
-        fallbackText: '1X',
-        bonus: '200% Bonus',
-        bonusType: 'Sports Starter',
+        shortCode: '1X',
+        logoFile: '1XBET.jpeg',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'Sports Starter',
+        validity: '30 Days',
+        accent: 'from-sky-500 to-blue-700',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'megapari',
         name: 'MegaPari',
-        logo: 'assets/MEGAPARI.jpeg',
-        fallbackBg: '#d90429',
-        fallbackText: 'MP',
-        bonus: '300% Bonus',
-        bonusType: 'Mega Casino Pack',
+        shortCode: 'MP',
+        logoFile: 'MEGAPARI.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'Mega Casino Pack',
+        validity: '30 Days',
+        accent: 'from-amber-400 to-orange-600',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'melbet',
         name: 'MelBet',
-        logo: 'assets/MELBET.jpeg',
-        fallbackBg: '#ffaa00',
-        fallbackText: 'MB',
-        bonus: '250% Bonus',
-        bonusType: 'Slots & Free Spins',
+        shortCode: 'MB',
+        logoFile: 'MELBET.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'Slots & Free Spins',
+        validity: '30 Days',
+        accent: 'from-yellow-400 to-amber-600',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'paripulse',
         name: 'PariPulse',
-        logo: 'assets/PARIPULSE.jpeg',
-        fallbackBg: '#00b4d8',
-        fallbackText: 'PP',
-        bonus: '150% Bonus',
-        bonusType: 'Live Dealer Club',
+        shortCode: 'PP',
+        logoFile: 'PARIPULSE.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'Live Casino Club',
+        validity: '30 Days',
+        accent: 'from-indigo-500 to-purple-700',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'linebet',
         name: 'LineBet',
-        logo: 'assets/LINEBET.png',
-        fallbackBg: '#2b9348',
-        fallbackText: 'LB',
-        bonus: '180% Bonus',
-        bonusType: 'VIP Cashback',
+        shortCode: 'LB',
+        logoFile: 'LINEBET.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'VIP Cashback',
+        validity: '30 Days',
+        accent: 'from-emerald-500 to-teal-700',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'betwinner',
         name: 'BetWinner',
-        logo: 'assets/BETWINNER.jpeg',
-        fallbackBg: '#1b4332',
-        fallbackText: 'BW',
-        bonus: '130% Bonus',
-        bonusType: 'Esports Power',
+        shortCode: 'BW',
+        logoFile: 'BETWINNER.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'Esports & Casino',
+        validity: '30 Days',
+        accent: 'from-green-500 to-emerald-800',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: '888starz',
         name: '888Starz',
-        logo: 'assets/888STARZ.jpeg',
-        fallbackBg: '#7209b7',
-        fallbackText: '888',
-        bonus: '200% Bonus',
-        bonusType: 'Crypto Special',
+        shortCode: '888',
+        logoFile: '888STARZ.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'Crypto Special',
+        validity: '30 Days',
+        accent: 'from-amber-500 to-red-600',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'betongame',
         name: 'BetOnGame',
-        logo: 'assets/BETONGAME.jpeg',
-        fallbackBg: '#e63946',
-        fallbackText: 'BOG',
-        bonus: '160% Bonus',
-        bonusType: 'Highroller Elite',
+        shortCode: 'BOG',
+        logoFile: 'BETONGAME.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
+        bonusType: 'HighRoller Vibe',
+        validity: '30 Days',
+        accent: 'from-cyan-500 to-blue-700',
+        ctaUrl: '#bonus-offers',
       },
       {
         id: 'winwinbet',
         name: 'WinWinBet',
-        logo: 'assets/WINWINBET.jpeg',
-        fallbackBg: '#0077b6',
-        fallbackText: 'WW',
-        bonus: '150% Bonus',
-        bonusType: 'Daily Reload',
+        shortCode: 'WWB',
+        logoFile: 'WINWINBET.png',
+        badge: '100% Bonus',
+        promoCode: 'AVEE',
         minDeposit: '$1',
-        validity: '30 Days'
-      }
+        bonusType: 'Daily Reload',
+        validity: '30 Days',
+        accent: 'from-fuchsia-500 to-indigo-700',
+        ctaUrl: '#bonus-offers',
+      },
     ];
 
-    // Renders circular brand badges and bookmaker cards
-    function renderPageContent() {
+    /**
+     * Handles image load errors gracefully by hiding the broken <img>
+     * and showing the clean fallback emblem inside the same container.
+     */
+    function handleLogoError(imgEl) {
       try {
-        const navContainer = document.getElementById('circular-nav');
-        const gridContainer = document.getElementById('cards-grid');
-        if (!navContainer || !gridContainer) return;
-
-        navContainer.innerHTML = '';
-        gridContainer.innerHTML = '';
-
-        bookmakers.forEach(brand => {
-          // Circular white logo badge in top bar
-          const navLink = document.createElement('a');
-          navLink.href = `#${brand.id}`;
-          navLink.className = 'flex flex-col items-center shrink-0 w-20 group text-center';
-          navLink.innerHTML = `
-            <div class="w-16 h-16 rounded-full bg-white p-1.5 flex items-center justify-center mb-2 shadow-lg group-hover:scale-110 group-hover:ring-2 group-hover:ring-[#00d4ff] transition-all overflow-hidden">
-              <img src="${brand.logo}" alt="${brand.name} logo" class="w-full h-full object-contain rounded-full" onerror="this.onerror=null;this.src='https://placehold.co/64x64/ffffff/0b192c?text=${encodeURIComponent(brand.fallbackText)}';">
-            </div>
-            <span class="text-xs font-bold text-gray-200 group-hover:text-[#00d4ff] transition-colors truncate w-full">${brand.name}</span>
-          `;
-          navContainer.appendChild(navLink);
-
-          // Bookmaker card
-          const card = document.createElement('article');
-          card.id = brand.id;
-          card.className = 'bg-[#1e3e62] border border-[#2b4c7e] hover:border-[#00d4ff] rounded-2xl p-6 shadow-xl flex flex-col justify-between transition-all duration-200 scroll-mt-24';
-          card.innerHTML = `
-            <div>
-              <div class="flex items-center justify-between gap-3 mb-4">
-                <div class="flex items-center gap-3.5 min-w-0">
-                  <div class="w-12 h-12 rounded-full bg-white p-1 flex items-center justify-center shrink-0 shadow overflow-hidden">
-                    <img src="${brand.logo}" alt="${brand.name}" class="w-full h-full object-contain rounded-full" onerror="this.onerror=null;this.src='https://placehold.co/48x48/ffffff/0b192c?text=${encodeURIComponent(brand.fallbackText)}';">
-                  </div>
-                  <div class="min-w-0">
-                    <h3 class="text-xl font-extrabold text-white leading-tight truncate">${brand.name}</h3>
-                    <span class="text-xs text-[#00d4ff] font-semibold">Verified Offer</span>
-                  </div>
-                </div>
-                <span class="bg-[#00ff66] text-black px-3.5 py-1.5 rounded-full font-extrabold text-sm shadow-sm shrink-0">
-                  ${brand.bonus}
-                </span>
-              </div>
-
-              <div class="flex items-center justify-between bg-[#0b192c] border border-dashed border-[#00d4ff] rounded-xl px-4 py-3 mb-5">
-                <div>
-                  <span class="block text-xs text-gray-400">Promo Code</span>
-                  <span class="font-black text-[#00d4ff] text-lg tracking-widest">AVEE</span>
-                </div>
-                <button type="button" onclick="copyCardCode(this)" class="bg-[#ffaa00] hover:bg-amber-400 text-black px-4 py-2 rounded-lg font-extrabold text-sm transition-colors cursor-pointer">
-                  Copy
-                </button>
-              </div>
-
-              <ul class="space-y-2.5 border-t border-[#2b4c7e] pt-4 mb-6 text-sm">
-                <li class="flex items-center justify-between">
-                  <span class="text-gray-300">Min. deposit</span>
-                  <span class="font-bold text-white">${brand.minDeposit}</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="text-gray-300">Bonus Type</span>
-                  <span class="font-bold text-[#00ff66]">${brand.bonusType}</span>
-                </li>
-                <li class="flex items-center justify-between">
-                  <span class="text-gray-300">Validity</span>
-                  <span class="font-bold text-white">${brand.validity}</span>
-                </li>
-              </ul>
-            </div>
-
-            <a href="#" onclick="handleClaimOffer('${brand.name}')" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-[#00d4ff] to-[#0077ff] hover:brightness-110 text-white font-extrabold text-base text-center shadow-lg shadow-[#0077ff]/30 transition-all block">
-              Claim Offer
-            </a>
-          `;
-          gridContainer.appendChild(card);
-        });
+        imgEl.style.display = 'none';
+        const fallback = imgEl.parentElement && imgEl.parentElement.querySelector('[data-fallback]');
+        if (fallback) {
+          fallback.classList.remove('hidden');
+          fallback.classList.add('flex');
+        }
       } catch (err) {
-        console.error('Error rendering bookmakers:', err);
+        console.error('Logo fallback error:', err);
       }
     }
 
-    // Copies text using execCommand for iframe compatibility
-    function copyTextToClipboard(text) {
+    /**
+     * Displays a non-blocking toast notification at the bottom-right corner.
+     */
+    function showToast(message) {
+      const banner = document.getElementById('toastBanner');
+      const text = document.getElementById('toastMessage');
+      if (!banner || !text) return;
+
+      text.textContent = message;
+      banner.classList.remove('hidden');
+
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 2600);
+    }
+
+    /**
+     * Copies the promo code to clipboard using execCommand fallback for iframe environments.
+     */
+    function copyPromoCode(code) {
+      const value = code || 'AVEE';
       try {
         const tempInput = document.createElement('textarea');
-        tempInput.value = text;
+        tempInput.value = value;
+        tempInput.setAttribute('readonly', '');
         tempInput.style.position = 'fixed';
-        tempInput.style.left = '-9999px';
+        tempInput.style.opacity = '0';
         document.body.appendChild(tempInput);
         tempInput.select();
-        const copied = document.execCommand('copy');
+        document.execCommand('copy');
         document.body.removeChild(tempInput);
-        return copied;
+        showToast(`PROMO CODE: ${value} copied!`);
       } catch (err) {
-        console.error('Clipboard copy error:', err);
-        return false;
+        console.error('Copy failed:', err);
+        showToast(`Use PROMO CODE: ${value}`);
       }
     }
 
-    // Displays non-blocking status toast
-    let toastTimer;
-    function showToast(message) {
-      const toast = document.getElementById('toast-notification');
-      const msgEl = document.getElementById('toast-message');
-      if (!toast || !msgEl) return;
+    /**
+     * Renders the circular quick-jump navigation logos and the detailed bookmaker cards.
+     */
+    function renderDirectory() {
+      const quickJumpEl = document.getElementById('quickJumpContainer');
+      const offersGridEl = document.getElementById('offersGrid');
 
-      msgEl.textContent = message;
-      toast.classList.remove('translate-y-20', 'opacity-0');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => {
-        toast.classList.add('translate-y-20', 'opacity-0');
-      }, 2400);
+      if (!quickJumpEl || !offersGridEl) return;
+
+      // Render circular quick-jump logos
+      quickJumpEl.innerHTML = BOOKMAKERS.map((item) => `
+        <a
+          href="#card-${item.id}"
+          class="group flex flex-col items-center gap-2 rounded-2xl border border-slate-800/90 bg-slate-900/70 p-3 text-center transition hover:-translate-y-0.5 hover:border-amber-400/70 hover:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400"
+          title="Jump to ${item.name}"
+        >
+          <div class="relative flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 border-amber-400/50 bg-slate-950 shadow-md transition group-hover:border-amber-300">
+            <img
+              src="${item.logoFile}"
+              alt="${item.name} logo"
+              loading="lazy"
+              onerror="handleLogoError(this)"
+              class="h-full w-full object-cover"
+            />
+            <span
+              data-fallback
+              class="hidden h-full w-full items-center justify-center bg-gradient-to-br ${item.accent} text-xs font-black tracking-tight text-white"
+            >
+              ${item.shortCode}
+            </span>
+          </div>
+          <span class="safe-text text-xs font-bold text-slate-200 group-hover:text-amber-300">
+            ${item.name}
+          </span>
+        </a>
+      `).join('');
+
+      // Render bookmaker offer cards
+      offersGridEl.innerHTML = BOOKMAKERS.map((item) => `
+        <article
+          id="card-${item.id}"
+          class="flex flex-col justify-between rounded-2xl border border-blue-900/70 bg-gradient-to-b from-slate-900 to-slate-950 p-5 shadow-lg transition hover:border-amber-400/50"
+        >
+          <div>
+            <!-- Card Top Header with Bookmaker Logo & Bonus Pill -->
+            <div class="flex items-center justify-between gap-3 border-b border-slate-800/90 pb-4">
+              <div class="flex min-w-0 items-center gap-3">
+                <div class="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-amber-400/50 bg-slate-950">
+                  <img
+                    src="${item.logoFile}"
+                    alt="${item.name} logo"
+                    loading="lazy"
+                    onerror="handleLogoError(this)"
+                    class="h-full w-full object-cover"
+                  />
+                  <span
+                    data-fallback
+                    class="hidden h-full w-full items-center justify-center bg-gradient-to-br ${item.accent} text-xs font-black text-white"
+                  >
+                    ${item.shortCode}
+                  </span>
+                </div>
+
+                <div class="min-w-0">
+                  <h3 class="safe-text truncate text-lg font-black text-white">${item.name}</h3>
+                  <p class="flex items-center gap-1 text-xs font-medium text-amber-300/90">
+                    <span>&#127920;</span>
+                    <span>Verified Offer</span>
+                  </p>
+                </div>
+              </div>
+
+              <span class="shrink-0 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-3 py-1 text-xs font-extrabold text-emerald-300">
+                ${item.badge}
+              </span>
+            </div>
+
+            <!-- Enlarged Promo Code Box inside Offer Card -->
+            <div class="mt-4 rounded-xl border border-amber-400/60 bg-amber-400/10 p-3.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span class="block text-[11px] font-bold uppercase tracking-wider text-amber-200/80">
+                    PROMO CODE:
+                  </span>
+                  <span class="text-2xl font-black tracking-wider text-amber-300">
+                    ${item.promoCode}
+                  </span>
+                </div>
+
+                <button
+                  type="button"
+                  onclick="copyPromoCode('${item.promoCode}')"
+                  class="rounded-xl bg-amber-400 px-3.5 py-2 text-xs font-black uppercase tracking-wide text-slate-950 shadow transition hover:bg-amber-300 active:scale-95"
+                >
+                  Copy Promo Code
+                </button>
+              </div>
+            </div>
+
+            <!-- Offer Details Table/Rows -->
+            <dl class="mt-4 space-y-2.5 text-sm">
+              <div class="flex items-center justify-between gap-2 rounded-lg bg-slate-900/80 px-3 py-2">
+                <dt class="text-slate-400">Min. Deposit</dt>
+                <dd class="font-bold text-white">${item.minDeposit}</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2 rounded-lg bg-slate-900/80 px-3 py-2">
+                <dt class="text-slate-400">Bonus Type</dt>
+                <dd class="safe-text font-bold text-slate-100">${item.bonusType}</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2 rounded-lg bg-slate-900/80 px-3 py-2">
+                <dt class="text-slate-400">Validity</dt>
+                <dd class="font-bold text-slate-100">${item.validity}</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Card Action Footer -->
+          <div class="mt-5 pt-2">
+            <a
+              href="${item.ctaUrl}"
+              onclick="copyPromoCode('${item.promoCode}')"
+              class="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-4 py-3 text-sm font-extrabold text-white transition hover:from-blue-500 hover:to-indigo-500"
+            >
+              <span>&#9861;</span>
+              <span>Claim Offer</span>
+            </a>
+          </div>
+        </article>
+      `).join('');
     }
 
-    // Card Copy button handler with "Copied!" feedback
-    function copyCardCode(btn) {
-      copyTextToClipboard('AVEE');
-      const prevLabel = btn.textContent;
-      btn.textContent = 'Copied!';
-      btn.classList.remove('bg-[#ffaa00]', 'hover:bg-amber-400');
-      btn.classList.add('bg-[#00ff66]');
-      showToast('Copied! Promo code AVEE ready.');
+    /**
+     * Calculates profit and total return for the bet calculator widget.
+     */
+    function calculateReturn() {
+      const stakeEl = document.getElementById('stakeInput');
+      const oddsEl = document.getElementById('oddsInput');
+      const profitEl = document.getElementById('profitOutput');
+      const returnEl = document.getElementById('returnOutput');
 
-      setTimeout(() => {
-        btn.textContent = prevLabel;
-        btn.classList.remove('bg-[#00ff66]');
-        btn.classList.add('bg-[#ffaa00]', 'hover:bg-amber-400');
-      }, 2000);
+      if (!stakeEl || !oddsEl || !profitEl || !returnEl) return;
+
+      const stake = Math.max(0, parseFloat(stakeEl.value) || 0);
+      const odds = Math.max(1, parseFloat(oddsEl.value) || 1);
+
+      const totalReturn = stake * odds;
+      const profit = totalReturn - stake;
+
+      profitEl.textContent = `$${profit.toFixed(2)}`;
+      returnEl.textContent = `$${totalReturn.toFixed(2)}`;
     }
 
-    // Global copy handler
-    function copyGlobalPromo() {
-      copyTextToClipboard('AVEE');
-      showToast('Copied! Use promo code AVEE.');
-    }
-
-    // Claim Offer click handler without external links
-    function handleClaimOffer(brandName) {
-      copyTextToClipboard('AVEE');
-      showToast(`Copied! Code AVEE for ${brandName}.`);
-    }
-
-    // Inline calculator calculation
-    function calculateInlineBet() {
-      try {
-        const stake = parseFloat(document.getElementById('inline-stake').value) || 0;
-        const odds = parseFloat(document.getElementById('inline-odds').value) || 1;
-        const totalReturn = Math.max(0, stake * odds);
-        const profit = Math.max(0, totalReturn - stake);
-
-        document.getElementById('inline-profit').textContent = `$${profit.toFixed(2)}`;
-        document.getElementById('inline-return').textContent = `$${totalReturn.toFixed(2)}`;
-      } catch (err) {
-        console.error('Inline calculator error:', err);
-      }
-    }
-
-    // Modal calculator controls
-    function openCalculatorModal() {
-      const modal = document.getElementById('calculator-modal');
-      if (!modal) return;
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      calculateModalBet();
-    }
-
-    function closeCalculatorModal() {
-      const modal = document.getElementById('calculator-modal');
-      if (!modal) return;
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function calculateModalBet() {
-      try {
-        const stake = parseFloat(document.getElementById('modal-stake').value) || 0;
-        const odds = parseFloat(document.getElementById('modal-odds').value) || 1;
-        const boost = document.getElementById('modal-boost').checked;
-
-        // 200% bonus boost adds 2x stake as bonus value
-        const effectiveStake = boost ? stake * 3 : stake;
-        const totalReturn = Math.max(0, effectiveStake * odds);
-        const profit = Math.max(0, totalReturn - stake);
-
-        document.getElementById('modal-profit').textContent = `$${profit.toFixed(2)}`;
-        document.getElementById('modal-return').textContent = `$${totalReturn.toFixed(2)}`;
-      } catch (err) {
-        console.error('Modal calculator error:', err);
-      }
-    }
-
-    // Close modal when clicking backdrop
-    document.getElementById('calculator-modal').addEventListener('click', function(event) {
-      if (event.target === this) {
-        closeCalculatorModal();
-      }
+    // Initialize directory and calculator when DOM is ready
+    document.addEventListener('DOMContentLoaded', () => {
+      renderDirectory();
+      calculateReturn();
     });
-
-    // Initialize page on load
-    window.onload = function() {
-      renderPageContent();
-      calculateInlineBet();
-    };
   </script>
 </body>
 </html>
