@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Bonus Codes | AVEE WINS</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bonus Codes: Promo Code AVEE | AVEE WINS</title>
   <style>
     body {
-      font-family: sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: #0b192c;
       color: #ffffff;
       margin: 0;
@@ -14,32 +15,353 @@
     h1 {
       text-align: center;
       color: #00d4ff;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #a0a0a0;
+      margin-bottom: 30px;
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 20px;
       max-width: 1200px;
       margin: 0 auto;
     }
     .card {
       background: #1e3e62;
-      border-radius: 10px;
+      border-radius: 12px;
       padding: 20px;
       position: relative;
       overflow: hidden;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      display: flex;
+      flex-direction: column;
     }
-    .card::before {
-      content: "";
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 80px;
-      height: 80px;
-      background-size: contain;
-      background-repeat: no-repeat;
-      background-position: center;
-      opacity: 0.2;
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 15px;
     }
-    .logo-1xbet::before
+    .logo-img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+      background: #ffffff;
+      padding: 5px;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 1.285rem;
+    }
+    .bonus-badge {
+      background: #00ff66;
+      color: #000000;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 1.15rem;
+      align-self: flex-start;
+      margin-bottom: 15px;
+    }
+    .promo-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0b192c;
+      border: 1px dashed #00d4ff;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin-bottom: 15px;
+    }
+    .promo-label {
+      color: #a0a0a0;
+      font-size: 0.9rem;
+    }
+    .promo-code {
+      font-weight: bold;
+      color: #00d4ff;
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+    }
+    .copy-btn {
+      background: #ffaa00;
+      color: #000000;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .copy-btn:hover {
+      background: #ffc107;
+    }
+    .details-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px 0;
+      border-top: 1px solid #2b4c7e;
+      padding-top: 15px;
+    }
+    .details-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+    .dt-label {
+      color: #a0a0a0;
+    }
+    .dt-value {
+      font-weight: bold;
+      color: #ffffff;
+    }
+    .claim-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(90deg, #00d4ff, #0077ff);
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      box-sizing: border-box;
+      margin-top: auto;
+      transition: filter 0.2s;
+    }
+    .claim-btn:hover {
+      filter: brightness(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bonus Codes</h1>
+  <p class="subtitle">Use promo code <b>AVEE</b> during registration to claim exclusive offers.</p>
+
+  <div class="grid">
+    <!-- 1XBET -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://sportsbettingsites.com/wp-content/uploads/sites/2/2020/09/1xbet-logo.png" alt="1XBET" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=1X'">
+        <h3>1XBET</h3>
+      </div>
+      <div class="bonus-badge">200% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">200 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/1xbet" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- MegaPari -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://bookmaker-ratings.com/wp-content/uploads/2022/08/megapari-logo.png" alt="MegaPari" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=MP'">
+        <h3>MegaPari</h3>
+      </div>
+      <div class="bonus-badge">300% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">300 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/megapari" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- MelBet -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://melbet.com/z/web/site/static/image/general/header/logo.png" alt="MelBet" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=MB'">
+        <h3>MelBet</h3>
+      </div>
+      <div class="bonus-badge">250% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">250 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/melbet" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- PariPulse -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://images.ctfassets.net/rglzprvadqae/6X7y3.../paripulse.png" alt="PariPulse" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=PP'">
+        <h3>PariPulse</h3>
+      </div>
+      <div class="bonus-badge">150% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">150 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/paripulse" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- LineBet -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://linebet.com/z/web/site/static/image/general/header/logo.png" alt="LineBet" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=LB'">
+        <h3>LineBet</h3>
+      </div>
+      <div class="bonus-badge">180% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">150 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/linebet" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- BetWinner -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://betwinner.com/assets/img/logo/logo.png" alt="BetWinner" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=BW'">
+        <h3>BetWinner</h3>
+      </div>
+      <div class="bonus-badge">130% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">150 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/betwinner" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- 888Starz -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://betting-sri-lanka.com/wp-content/uploads/2021/10/888starz-logo-1.png" alt="888Starz" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=88'">
+        <h3>888Starz</h3>
+      </div>
+      <div class="bonus-badge">200% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">200 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">30x Wagering</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/888starz" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- BetOnGame -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://betongame.com/static/img/logo.png" alt="BetOnGame" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=BOG'">
+        <h3>BetOnGame</h3>
+      </div>
+      <div class="bonus-badge">160% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">150 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/betongame" class="claim-btn">Claim Offer</a>
+    </article>
+
+    <!-- WinWinBet -->
+    <article class="card">
+      <div class="card-header">
+        <img src="https://winwinbet.com/assets/img/logo.png" alt="WinWinBet" class="logo-img" onerror="this.src='https://via.placeholder.com/50?text=WW'">
+        <h3>WinWinBet</h3>
+      </div>
+      <div class="bonus-badge">150% Bonus</div>
+      <div class="promo-box">
+        <div>
+          <div class="promo-label">Promo Code</div>
+          <div class="promo-code">AVEE</div>
+        </div>
+        <button class="copy-btn" onclick="copyCode('AVEE', this)">Copy</button>
+      </div>
+      <ul class="details-list">
+        <li class="details-item"><span class="dt-label">Min. deposit</span><span class="dt-value">200 PKR</span></li>
+        <li class="details-item"><span class="dt-label">Wagering</span><span class="dt-value">5x Accumulator</span></li>
+        <li class="details-item"><span class="dt-label">Validity</span><span class="dt-value">30 Days</span></li>
+      </ul>
+      <a href="/go/winwinbet" class="claim-btn">Claim Offer</a>
+    </article>
+  </div>
+
+  <script>
+    function copyCode(code, btn) {
+      navigator.clipboard.writeText(code).then(() => {
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied!';
+        btn.style.background = '#00ff66';
+        btn.style.color = '#000000';
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.style.background = '#ffaa00';
+          btn.style.color = '#000000';
+        }, 2000);
+      }).catch(err => {
+        console.error('Failed to copy: ', err);
+      });
+    }
+  </script>
+
+</body>
+</html>
